@@ -1,25 +1,15 @@
 This page is part of the MG-RAST help system, please consider a glance at [the manual](ftp://ftp.metagenomics.anl.gov/manual.pdf) if this glossary does not answer your questions.
 
 
-Analysis Container
-
-Normalization
-
-Profile
-
 Accession numbers
-MG-RAST IDs also serve as accession numbers to be used in publications, they are created after successful submission of the jobs. MG-RAST accession numbers exist for projects and for individual metagenomes. The format for projects is mgp12345(e.g. mgp128), the format for shotgun and amplicong metagenomes as well as metatranscriptomes is mgm4440283.3. 
+MG-RAST IDs also serve as accession numbers to be used in publications, they are created after successful submission of the jobs. MG-RAST accession numbers exist for projects and for individual metagenomes. The format for projects is mgp<INT> (e.g. [mgp128](http://metagenomics.anl.gov/linkin.cgi?project=mgp128)), the format for shotgun and amplicong metagenomes as well as metatranscriptomes is mgm<INT>.<INT>(e.g. [mgm4440283.3](http://metagenomics.anl.gov/linkin.cgi?metagenome=mgm4440283.3) ). 
 These unique identifiers are assigned at data publication time.
 
 In your publications you can provide a stable link to an MG-RAST job or project using the following URLs:
-http://metagenomics.anl.gov/linkin.cgi?metagenome=
-http://metagenomics.anl.gov/linkin.cgi?project=
+* http://metagenomics.anl.gov/linkin.cgi?metagenome=
+* http://metagenomics.anl.gov/linkin.cgi?project=
 
-
-For example, for the metagenome ID 4440283.3 the URL is: http://metagenomics.anl.gov/linkin.cgi?metagenome=4440283.3
-
-
-
+For example, for the metagenome ID 4440283.3 the URL is: http://metagenomics.anl.gov/linkin.cgi?metagenome=mgm4440283.3
 
 Alpha diversity
 A term used in (microbial) ecology to describe the number of distinct species in a given sample.
@@ -28,6 +18,8 @@ A term used in (microbial) ecology to describe the number of distinct species in
 Alignment
 MG-RAST uses BLAT to find sequences in the metagenomic dataset which are homologous to sequences in the M5NR database. The alignments are the comparison of the two sequences showing the degree of similarity. MG-RAST amino acid alignments are the result of running FragGeneScan on the metagenomic sequences to find predicted ORFs and then using BLAT to compare their translated amino acid sequences with the M5NR non-redundant protein database.
 
+Analysis container
+<<TO BE WRITTEN>>
 
 Annotation
 For MG-RAST we define an annotation as an automatically assigned of a putative gene function. We attempt to define a function for every sequence submitted to MG-RAST by running BLAT (note not BLAST). Instead of assigning putative functions from just one source we search a large number of databases to provide the user with the option of selecting the source for the functions assigned to their sequences. Users can select to see their functions displayed as e.g. SEED functional assignments or GenBank functions. The user interface offers a selection of annotations that are also used for all comparisons and downstream analyses.
