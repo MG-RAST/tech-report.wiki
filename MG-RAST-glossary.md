@@ -58,12 +58,20 @@ see Features
 The Inbox is a temporary storage location where you can assemble all of the data required for submission of your metagenomic dataset. The location is private and the contents and can only be viewed by the account owner. Uploaded files in your inbox can be manipulated, e.g. compressed and/or archived files can be unpacked and sequence files can be demultiplexed. Once all the necessary files are present in your inbox you can proceed to submit your dataset(s) to MG-RAST to start the analysis. Files in the inbox will be retained for 4 days before being automatically removed.
 
 
+### LOG 10
+`to be added`
+
+
 ###M5NR
 The non-redundant database (Wilke et al, BMC Bioinformatics 2011) contains sequences and annotations from multiple sources. The database is based on the use of MD5 checksums of the sequences, separating sequence data from the annotation data (sequence identifiers, potential species identifiers, and annotations) from multiple publicly available databases. Two databases are maintained for protein and ribosomal sequence data. The protein database sources are GO, IMG, KEGG, NCBI (RefSeq & GenBank), SEED, UniProt, eggNOG and PATRIC, ribosomal sources are RDP, Silva and greengenes.
 
 
 ###Metadata
 In its most general form, data describing data. In the way we use it here it generally describes data in addition to the sequence data, e.g. biome, pH, geographical location. Note that accurate metadata in machine readable formats enables a lot of the analysis via MG-RAST or QIIME. We use [Genomics Standards Consortium](http://www.gensc.org).
+
+
+### Normalisation
+`to be added`
 
 
 ###Nucleotide position profile
