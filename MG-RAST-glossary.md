@@ -40,6 +40,7 @@ Data in MG-RAST can be private to the owner (submitting user), shared (see shari
 
 
 ###Feature prediction
+[#feature-prediction]
 Sequences submitted to MG-RAST are analyzed for genes (both protein coding and ribosomal genes) using FragGeneScan for proteins and BLAT similarity searches for ribosomal genes.
 
 
@@ -48,7 +49,7 @@ Comparing sets of sequences is facilitated by grouping sets of annotations into 
 
 
 ###Gene prediction
-see (###Feature-prediction)
+see (#Feature-prediction)
 
 
 ###Inbox
@@ -60,7 +61,7 @@ The non-redundant database (Wilke et al, BMC Bioinformatics 2011) contains seque
 
 
 ###Metadata
-In its most general form, data describing data. In the way we use it here it generally describes data in addition to the sequence data, e.g. biome, pH, geographical location. Note that accurate metadata in machine readable formats enables a lot of the analysis via MG-RAST or QIIME. We use [Genomics Standards Consortium(http://www.gensc.org).
+In its most general form, data describing data. In the way we use it here it generally describes data in addition to the sequence data, e.g. biome, pH, geographical location. Note that accurate metadata in machine readable formats enables a lot of the analysis via MG-RAST or QIIME. We use [Genomics Standards Consortium](http://www.gensc.org).
 
 
 ###Nucleotide position profile
