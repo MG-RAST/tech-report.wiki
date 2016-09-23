@@ -93,5 +93,5 @@ Allow other users to see data stored in MG-RAST. The submitting user can share d
 
 ### Study 
 (formerly known as Project)
-A study is a group of data sets. A data set can be member of many studies. The inclusion of a data set in a study is controlled by the [#owner](owner) of said study. The web interface provides a study editor where you can add summary descriptions, contact information, upload images and tables.
+A study is a group of data sets. A data set can be member of many studies. The inclusion of a data set in a study is controlled by the [owner](MG-RAST-glossary#owner) of said study. The web interface provides a study editor where you can add summary descriptions, contact information, upload images and tables.
 
