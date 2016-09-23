@@ -14,6 +14,8 @@ These unique identifiers are assigned at data publication time.
 In your publications you can provide a stable link to an MG-RAST job or project using the following URLs:
 http://metagenomics.anl.gov/linkin.cgi?metagenome=
 http://metagenomics.anl.gov/linkin.cgi?project=
+
+
 For example, for the metagenome ID 4440283.3 the URL is: http://metagenomics.anl.gov/linkin.cgi?metagenome=4440283.3
 
 
