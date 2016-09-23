@@ -60,7 +60,7 @@ The non-redundant database (Wilke et al, BMC Bioinformatics 2011) contains seque
 
 
 ###Metadata
-In its most general form, data describing data. In the way we use it here it generally describes data in addition to the sequence data, e.g. biome, pH, geographical location. Note that accurate metadata in machine readable formats enables a lot of the analysis via MG-RAST or QIIME. We use GSC (Genomics Standards Consortium)[http://www.gensc.org]
+In its most general form, data describing data. In the way we use it here it generally describes data in addition to the sequence data, e.g. biome, pH, geographical location. Note that accurate metadata in machine readable formats enables a lot of the analysis via MG-RAST or QIIME. We use [Genomics Standards Consortium(http://www.gensc.org).
 
 
 ###Nucleotide position profile
@@ -80,7 +80,7 @@ By default a data set in MG-RAST is private and is visible to the submitting use
 
 
 ###Project
-(see [#study])
+see (#study)
 
 
 ###Public data
