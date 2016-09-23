@@ -18,7 +18,7 @@ A term used in (microbial) ecology to describe the number of distinct species in
 
 
 ###Alignment
-MG-RAST uses BLAT to find sequences in the metagenomic dataset which are homologous to sequences in the M5NR database. The alignments are the comparison of the two sequences showing the degree of similarity. MG-RAST amino acid alignments are the result of running FragGeneScan (Rho et al, NAR, 2010, Vol. 38, issue 20) on the metagenomic sequences to find predicted ORFs and then using BLAT to compare their translated amino acid sequences with the M5NR non-redundant protein database.
+MG-RAST uses BLAT to find sequences in the metagenomic dataset which are homologous to sequences in the M5NR database. The alignments are the comparison of the two sequences showing the degree of similarity. MG-RAST amino acid alignments are the result of comparing features observed in submitted sequences against sequence databases in M5NR.
 
 ###Analysis container
 ``<<TO BE WRITTEN>>'
@@ -39,9 +39,8 @@ DRISEE, or Duplicate read inferred sequencing error estimation, is a method desc
 Data in MG-RAST can be private to the owner (submitting user), shared (see sharing) with a limited number of people or publicly visible to everyone who uses MG-RAST.
 
 
-###Feature prediction
-[#feature-prediction]
-Sequences submitted to MG-RAST are analyzed for genes (both protein coding and ribosomal genes) using FragGeneScan for proteins and BLAT similarity searches for ribosomal genes.
+###Features
+Features are extracted from nucleic acid sequence data submitted to MG-RAST. Features are also referred to as "genes". Protein coding and ribosomal genes are identified by using FragGeneScan and similarity searches respectively.
 
 
 ###Functional Hierarchy
@@ -49,7 +48,7 @@ Comparing sets of sequences is facilitated by grouping sets of annotations into 
 
 
 ###Gene prediction
-see (#Feature-prediction)
+see Features
 
 
 ###Inbox
@@ -81,7 +80,7 @@ By default a data set in MG-RAST is private and is visible to the submitting use
 
 
 ###Project
-see (#study)
+see Study
 
 
 ###Public data
@@ -93,9 +92,6 @@ Allow other users to see data stored in MG-RAST. The submitting user can share d
 
 
 ### Study 
-(formerly known as project)
+(formerly known as Project)
 A study is a group of data sets. A data set can be member of many studies. The inclusion of a data set in a study is controlled by the [#owner](owner) of said study. The web interface provides a study editor where you can add summary descriptions, contact information, upload images and tables.
 
-###Workbench
-
-The workbench on the analysis page is a tool you can use to select sets of hits and analyze them as distinct sets rather than as part of the complete metagenome, e.g. the set of sequences with the functional annotation ‘Transketolase’. Multiple sets can be stored in the workbench but only one can be selected and active. Other analyses tools will display a ‘use features from workbench’ option which will restrict the analysis to the set selected in the workbench. The number of hits which can be transferred to the workbench from the data tables is currently limited to around 40,000 due to technical reasons which we are working to circumvent.
