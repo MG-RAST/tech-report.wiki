@@ -70,21 +70,20 @@ The nucleotide position profiles shows the relative abundance of all four bases 
 ###Owner
 The person who controls access to a data set, this is usually the person who submitted the data set. Ownership can be assigned to another MG-RAST user at upload time if this is not the case, e.g. if a data set is uploaded by a student for a PI.
 
-
-###Primary project (sequencing project)
-As a data set can be part of many projects, the primary project is used to indicate which data sets were created together (e.g. in the same experiment). The  owner of a data set can define the primary project
-
-
 ###Private data
 By default a data set in MG-RAST is private and is visible to the submitting user only or shared with other MG-RAST users (see sharing). We reserve the right to delete private data sets after 120 days.
 
 
 ###Project
-see Study
+see [Study](MG-RAST-glossary#study)
 
 
 ###Public data
 By default a data set in MG-RAST is only visible to the submitting user. Users can share (see sharing) data sets with other users or decide to make a data set public, in which case it will be visible to all registered users of MG-RAST as well as anonymous unregistered users without a login. Once a dataset has been made public we will maintain it on our servers for the lifetime of the project.
+
+
+### Recipe
+`to be added`
 
 
 ###Sharing
@@ -93,5 +92,6 @@ Allow other users to see data stored in MG-RAST. The submitting user can share d
 
 ### Study 
 (formerly known as Project)
-A study is a group of data sets. A data set can be member of many studies. The inclusion of a data set in a study is controlled by the [owner](MG-RAST-glossary#owner) of said study. The web interface provides a study editor where you can add summary descriptions, contact information, upload images and tables.
+A study is a group of data sets. A data set can be member of many studies, the primary study (previously primary project) indicates data provenance.
+The inclusion of a data set in a study is controlled by the [owner](MG-RAST-glossary#owner) of said study. The web interface provides a study editor.
 
