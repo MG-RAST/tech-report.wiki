@@ -42,6 +42,9 @@ Data in MG-RAST can be private to the owner (submitting user), shared (see shari
 ###Features
 Features are extracted from nucleic acid sequence data submitted to MG-RAST. Features are also referred to as "genes". Protein coding and ribosomal genes are identified by using FragGeneScan and similarity searches respectively.
 
+#### Filter
+TBA
+
 
 ###Functional Hierarchy
 Comparing sets of sequences is facilitated by grouping sets of annotations into higher level functional groups. A number of projects curate those functional hierarchies (e.g. SEED SubSystems, COGs, NOGs, KEGG Orthologs). The basis for the assignment to any functional hierarchy is the annotation of the sequences.
