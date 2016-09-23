@@ -48,7 +48,7 @@ Comparing sets of sequences is facilitated by grouping sets of annotations into 
 
 
 ###Gene prediction
-see (#Feature-prediction)
+see (###Feature-prediction)
 
 
 ###Inbox
