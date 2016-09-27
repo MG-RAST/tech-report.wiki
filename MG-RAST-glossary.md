@@ -85,6 +85,10 @@ The nucleotide position profiles shows the relative abundance of all four bases 
 ###Owner
 The person who controls access to a data set, this is usually the person who submitted the data set. Ownership can be assigned to another MG-RAST user at upload time if this is not the case, e.g. if a data set is uploaded by a student for a PI.
 
+### PCoA
+`to be added`
+
+
 ###Private data
 By default a data set in MG-RAST is private and is visible to the submitting user only or shared with other MG-RAST users (see sharing). We reserve the right to delete private data sets after 120 days.
 
