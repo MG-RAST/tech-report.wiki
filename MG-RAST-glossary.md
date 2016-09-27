@@ -31,6 +31,10 @@ For MG-RAST we define an annotation as an automatically assigned of a putative g
 A user uploaded set of sequences that was analyzed as a single job in MG-RAST.
 
 
+###Distance metric
+`to be added`
+
+
 ###DRISEE
 DRISEE, or Duplicate read inferred sequencing error estimation, is a method described by Keegan et al. PLoS CB 2012 to provide a novel measure for sequencing error for whole genome shotgun metagenomic sequence data.
 
