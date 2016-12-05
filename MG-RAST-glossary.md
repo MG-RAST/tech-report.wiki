@@ -1,7 +1,7 @@
 This page is part of the MG-RAST help system, please consider a glance at [the manual](ftp://ftp.metagenomics.anl.gov/manual.pdf) if this glossary does not answer your questions.
 
 
-###Accession numbers and linking to MG-RAST
+###Accession numbers and linking to MG-RAST (see also Identifiers)
 MG-RAST IDs also serve as accession numbers to be used in publications, they are created after successful submission of the jobs. MG-RAST accession numbers exist for projects and for individual metagenomes. The format for projects is `mgp<INT>` (e.g. [mgp128](http://metagenomics.anl.gov/linkin.cgi?project=mgp128)), the format for shotgun and amplicong metagenomes as well as metatranscriptomes is `mgm<INT>.<INT>`(e.g. [mgm4440283.3](http://metagenomics.anl.gov/linkin.cgi?metagenome=mgm4440283.3) ). 
 These unique identifiers are assigned at data publication time.
 
@@ -57,6 +57,10 @@ Comparing sets of sequences is facilitated by grouping sets of annotations into 
 ###Gene prediction
 see Features
 
+###Identifiers
+The system provides a number of identifiers, each data set overview page lists the data set identifier, (note that it may be temporary if the data set has not been released to the public yet).
+
+The sample and library identifiers can NOT be used to identify data sets as there might be multiple data sets per sample and/or library. We note that job numbers can be used to identify data sets when communicating with the help desk.
 
 ###Inbox
 The Inbox is a temporary storage location where you can assemble all of the data required for submission of your metagenomic dataset. The location is private and the contents and can only be viewed by the account owner. Uploaded files in your inbox can be manipulated, e.g. compressed and/or archived files can be unpacked and sequence files can be demultiplexed. Once all the necessary files are present in your inbox you can proceed to submit your dataset(s) to MG-RAST to start the analysis. Files in the inbox will be retained for 4 days before being automatically removed.
