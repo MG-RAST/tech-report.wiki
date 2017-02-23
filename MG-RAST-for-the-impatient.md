@@ -25,6 +25,7 @@ If you are having **technical issues**, please bear in mind they might be relate
 *     restart your browser
 *     in some cases restarting Windows has helped
 *     ensure sufficient RAM is available for the Analysis page
+*     make sure to include MG-RAST assigned identifiers in the body of the email
 
 We have heard from researchers that some computers could not upload while the computer next to them worked fine. So as a final step please try another (recent and updated) computer.
 
