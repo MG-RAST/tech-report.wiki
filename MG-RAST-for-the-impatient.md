@@ -43,7 +43,7 @@ MG-RAST accession numbers for individual data sets and studies (multiple data se
 Any recent browser is supported, we test with Firefox. For larger analyses we recommend 16GB RAM or more. The [R client](https://mg-rast.github.io/matR/) and the [scripts](https://github.com/MG-RAST/MG-RAST-Tools) are tested on Linux systems.
 
 ### Further reading
-The [MG-RAST manual](ftp://ftp.metagenomics.anl.gov/manual.pdf) and Metagenomics-a guide from sampling to data analysis (PMID [22587947](http://microbialinformaticsj.biomedcentral.com/articles/10.1186/2042-5783-2-3)) in Microbial Informatics and Experimentation, 2012 is a review on best practices for experiment design.
+The [MG-RAST manual](ftp://ftp.metagenomics.anl.gov/manual.pdf) and [Metagenomics-a guide from sampling to data analysis](http://microbialinformaticsj.biomedcentral.com/articles/10.1186/2042-5783-2-3)).
 
 MG-RAST uses [SHOCK](http://ieeexplore.ieee.org/abstract/document/7406331/), [AWE](http://ieeexplore.ieee.org/abstract/document/6691723/) and [SkyPort](http://dl.acm.org/citation.cfm?id=2689680).
 
