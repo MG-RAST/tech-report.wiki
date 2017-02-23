@@ -32,7 +32,7 @@ We have heard from researchers that some computers could not upload while the co
 You must choose **quality control** options at the time you submit your job. MG-RAST provides several options for quality control (QC) filtering for nucleotide sequence data, including  removal of artificial duplicate reads, quality-based read trimming, length-based read trimming, and screening for DNA of model organisms (or humans). These filters are applied before the data are submitted for annotation.
 
 ### Download
-All data and derived products in MG-RAST can be downloaded (provided you have the correct authorization). We aim to make data available in industry standard formats and encourage data re-use. Data is available in form of files produced by the pipeline and as results obtained form our [RESTful API](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004008).
+All data and derived products in MG-RAST can be downloaded (provided you have the correct authorization). We aim to make data available in industry standard formats and encourage data re-use. Data is available in form of files produced by the pipeline and as results obtained form our [RESTful API](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1004008). Throughout the MG-RAST UI we aim to make data objects available in JSON format for downstream analysis.
 
 ### Identifiers
 The MG-RAST pipeline assigns a **job number** and puts the data in a queue for computation.  The similarity search step is computationally expensive. Small jobs can complete as fast as hours, while large jobs can spend a week waiting in line for computational resources. Your jobs requested priority and current system load determine your run time, we cannot predict run times.
@@ -42,11 +42,10 @@ MG-RAST accession numbers for individual data sets and studies (multiple data se
 ### System Requirements
 Any recent browser is supported, we test with Firefox. For larger analyses we recommend 16GB RAM or more. The [R client](https://mg-rast.github.io/matR/) and the [scripts](https://github.com/MG-RAST/MG-RAST-Tools) are tested on Linux systems.
 
-
 ### Further reading
 The [MG-RAST manual](ftp://ftp.metagenomics.anl.gov/manual.pdf) and Metagenomics-a guide from sampling to data analysis (PMID [22587947](http://microbialinformaticsj.biomedcentral.com/articles/10.1186/2042-5783-2-3)) in Microbial Informatics and Experimentation, 2012 is a review on best practices for experiment design.
 
-
+MG-RAST uses [SHOCK](http://ieeexplore.ieee.org/abstract/document/7406331/), [AWE](http://ieeexplore.ieee.org/abstract/document/6691723/) and [SkyPort](http://dl.acm.org/citation.cfm?id=2689680).
 
 
 
