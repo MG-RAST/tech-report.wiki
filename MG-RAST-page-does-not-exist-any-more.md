@@ -6,4 +6,3 @@ As things have changed, we suggest you take a look at the updated user manual at
 
 Please note that we typically make older version available for a while after introducing a new version.
 
-For version 3.0 please check http://v3-web.metagenomics.anl.gov (Note that new data will NOT be accessible on version 3.0)
